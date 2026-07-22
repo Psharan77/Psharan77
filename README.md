@@ -1,4 +1,4 @@
-<h1 align="center">Hello Guys! We Are OSSInsight! 👁️</h1>
+<h1 align="center">Hello Guys!  👁️</h1>
 
 <div align="center">
 <a href="https://ossinsight.io">
@@ -11,7 +11,7 @@
   •
   <b><a href="https://ossinsight.io/collections/open-source-database">Repo Rankings</a></b>
   •
-  <b><a href="https://ossinsight.io/analyze/Ovilia">Developer Analytics</a></b>
+  <b><a href="https://ossinsight.io/analyze/Ovilia">Full Stack Developer </a></b>
   •
   <a href="https://ossinsight.io/analyze/pingcap/tidb">Repo Analytics</a>
   •
